@@ -1,10 +1,10 @@
 Strpaths is a Cytoscape plugin that allows users to [TODO: complete this introduction].
 
-## Requirements
+### Requirements
 
 Strpaths is compatible with Cytoscape version 2.8.
 
-## Quick Start - Demo
+### Quick Start - Demo
 
 All you need to get started is Cytoscape 2.8 and the Strpaths plug-in!
 
