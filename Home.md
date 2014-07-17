@@ -24,3 +24,5 @@ All you need to get started is Cytoscape 2.8 and the Strpaths plug-in!
 5- Restart Cytoscape.
 
 6- Run the plugin, which is under "plugins" tab (plugins->Strongest Path).
+
+* You can find the instruction on [how to run the plugin here](https://github.com/strpaths/release/wiki/How-to-run-plugin).
