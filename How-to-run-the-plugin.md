@@ -4,11 +4,16 @@
 
 2- After running Cytoscape 2.X, you can find the Strpaths plugin in submenu **plugins->Strongest Path**.
 
-3- In the first step, you should select either your own datasets or default datasets that are provided along with the plugin for using in the further step. Now you can select the genes dataset that you want to work on with Strongest Plugin. 
+3- In the first step, you should select either your own datasets or default datasets provided along with the plugin for using in the further steps. 
+* If you select the **Internal Database** option, you should choose one species, _Human_ or _Mouse_, that you want to work on it with the Plugin. 
 
 ![choose dataset](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/choose-db.png)
 
-This plugin has two tabs 'Strongest Path' and 'Expand'.
+* If you select the **User Provided Database** option, you should import your own files including annotation and PPI network into the plugin at the next step.
+
+(a figure must be added for this step)
+
+4- This plugin has two tabs '**Strongest Path**' and '**Expand**'.
 
 ## Strongest Path
 
@@ -22,11 +27,11 @@ In this section, plugin finds and illustrates the strongest path from the **sour
 
 3- Use the sliding bar in the last panel to set a threshold on the distances between genes.
 
-4- Hit 'view results' to see the graph that illustrates the strongest path from source genes to destination genes in the databases that you selected.
+4- Hit 'view results' to see the graph that illustrates the most confident paths from source genes to destination genes in the PPI networks of the selected databases.
 
 ## Expand
 
-In this section you're able to view the subnetwork of specific genes in the databases that you specify. Moreover, you could expand the network and add new genes to the network based on their relationship with the current genes in the network.
+In this section you're able to view the subnetwork of specific genes in the selected databases. Moreover, you could expand the network and add new genes to the network based on the confidence of their connections with the current genes in the network.
 
 ![Expand Tab](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/expand.png)
 
