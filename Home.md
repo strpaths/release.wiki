@@ -16,4 +16,11 @@ All you need to get started is Cytoscape 2.8 and the Strpaths plug-in!
 
 <!-- 3- More detailed information can be found in the Installation Section. -->
 
-3- [TODO: complete the installation instruction]
+3- Download datasets from here:
+<url> [TODO: copy the link to the jar file here]
+
+4- Unzip dataset.zip (that you downloaded in the previous step) to your Cytoscape plugin path (i.e. [path_to_cytoscape_2.x]/plugins/ )
+
+5- Restart Cytoscape.
+
+6- Run the plugin, which is under "plugins" tab (plugins->Strongest Path).
