@@ -1,10 +1,10 @@
 # Plugin, How To!
 
-1- First of all you need to install the plugin. [Please find installation instructions here](https://github.com/strpaths/release/wiki#quick-start---demo).
+1- First of all you need to install the plugin. Please find installation instructions [here](https://github.com/strpaths/release/wiki#quick-start---demo).
 
-2- Then you need to run Cytoscape 2.X and then run the plugin from plugins->Strongest Path.
+2- After running Cytoscape 2.X, you can find the Strpaths plugin in submenu **plugins->Strongest Path**.
 
-3- Now you can select the genes dataset that you want to work on with Strongest Plugin. You can either select your own datasets or use default datasets that are provided along with the plugin.
+3- In the first step, you should select either your own datasets or default datasets that are provided along with the plugin for using in the further step. Now you can select the genes dataset that you want to work on with Strongest Plugin. 
 
 ![choose dataset](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/choose-db.png)
 
