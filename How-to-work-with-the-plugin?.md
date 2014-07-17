@@ -22,4 +22,24 @@ In this section, plugin finds and illustrates the strongest path from the **sour
 
 3- Use the sliding bar in the last panel to set a threshold on the distances between genes.
 
-4- 
+4- Hit 'view results' to see the graph that illustrates the strongest path from source genes to destination genes in the databases that you selected.
+
+## Expand
+
+In this section you're able to view the subnetwork of specific genes in the databases that you specify. Moreover, you could expand the network and add new genes to the network based on their relationship with the current genes in the network.
+
+![Expand Tab](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/expand.png)
+
+### Step 1: Show network
+
+1- Select genes in the first panel. You could either type names of the genes in the text box or use an external file that contains the gene names (use later option if you want to enter many genes).
+
+2- Then select the databases in the third panel. Note that if you selected your own database at the first step, this section would be disabled.
+
+3- Click on 'Show network'.
+
+### Step 2: Expand network
+
+1- In the third panel select the number of new genes that you want to be added to the network.
+
+2- Click on 'Expand by confidences'.
