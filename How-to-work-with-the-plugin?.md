@@ -8,5 +8,18 @@
 
 ![choose dataset](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/choose-db.png)
 
-you could use 
+This plugin has two tabs 'Strongest Path' and 'Expand'.
 
+## Strongest Path
+
+In this section, plugin finds and illustrates the strongest path from the **source genes** to the **destination genes**.
+
+![Strongest Path Tab](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/strongest-path.png)
+
+1- Select source genes and destination genes in first two panels. You could either type names of the genes in the text box or use an external file that contains the gene names (use later option if you want to enter many genes).
+
+2- Then select the databases in the third panel. Note that if you selected your own database at the first step, this section would be disabled. 
+
+3- Use the sliding bar in the last panel to set a threshold on the distances between genes.
+
+4- 
