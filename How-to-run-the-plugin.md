@@ -11,7 +11,7 @@
 
 * If you select the **User Provided Database** option, you should import your own files including annotation and PPI network into the plugin at the next step.
 
-(a figure must be added for this step)
+`a figure must be added for this step`
 
 4- This plugin has two tabs '**Strongest Path**' and '**Expand**'.
 
@@ -25,7 +25,7 @@ In this section, plugin finds and illustrates the strongest path from the **sour
 
 2- Then select the databases in the third panel. Note that if you selected your own database at the first step, this section would be disabled. 
 
-3- Use the sliding bar in the last panel to set a threshold on the distances between genes.
+3- Use the sliding bar in the last panel to set a threshold on the distances between genes.`provide more details about this threshold.`
 
 4- Hit 'view results' to see the graph that illustrates the most confident paths from source genes to destination genes in the PPI networks of the selected databases.
 
