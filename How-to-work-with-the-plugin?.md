@@ -6,5 +6,7 @@
 
 3- Now you can select the genes dataset that you want to work on with Strongest Plugin. You can either select your own datasets or use default datasets that are provided along with the plugin.
 
+![choose dataset](https://github.com/strpaths/release/blob/master/wiki-files/choose-db.png)
+
 you could use 
 
