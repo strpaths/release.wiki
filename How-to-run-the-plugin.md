@@ -1,4 +1,4 @@
-# Plugin How To
+# Plugin, How To!
 
 1- First of all you need to install the plugin. [Please find installation instructions from here](https://github.com/strpaths/release/wiki#quick-start---demo).
 
