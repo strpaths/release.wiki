@@ -1,6 +1,6 @@
 # Plugin, How To!
 
-1- First of all you need to install the plugin. [Please find installation instructions from here](https://github.com/strpaths/release/wiki#quick-start---demo).
+1- First of all you need to install the plugin. [Please find installation instructions here](https://github.com/strpaths/release/wiki#quick-start---demo).
 
 2- Then you need to run Cytoscape 2.X and then run the plugin from plugins->Strongest Path.
 
