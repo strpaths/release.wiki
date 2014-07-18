@@ -11,7 +11,7 @@
 
 * If you select the **User Provided Database** option, you should import your own files including annotation and PPI network into the plugin at the next step.
 
-![User provided database](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/user-provided-db.png)
+![User provided database](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/user-provided-db2.png)
 
 4- This plugin has two tabs **Strongest Path** and **Expand**.
 
