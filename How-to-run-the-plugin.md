@@ -25,7 +25,7 @@ In this section, plugin finds and illustrates the strongest path from the **sour
 
 2- Then select the databases in the third panel. Note that if you selected your own database at the first step, this section would be disabled. 
 
-3- Use the sliding bar in the last panel to set a threshold on the distances between genes.`provide more details about this threshold.`
+3- Use the sliding bar in the last panel to accept more paths based the differences between their confidence and the strongest path confidence. If you set the sliding bar to 0 then only the strongest path (the path with the maximum confidence will be found and shown). If you set the sliding bar to a greater value, you allow the paths with lower confidences than the strongest path's confidence, to be shown. Basically, the greater the value of the sliding bar, the more paths will be found.
 
 4- Click on `View results` to see the graph that illustrates the most confident paths from source genes to destination genes in the PPI networks of the selected databases.
 
