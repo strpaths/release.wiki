@@ -43,8 +43,14 @@ In this section you are able to view the subnetwork of specific genes in the sel
 
 3- Click on `Show network`.
 
+Sample output:
+![Network](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/network.png)
+
 ### Step 2: Expand network
 
 1- In the third panel select the number of new genes that you want to be added to the network.
 
 2- Click on `Expand by confidences`.
+
+Sample output:
+![Expanded network](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/expanded.png)
