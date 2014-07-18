@@ -31,7 +31,7 @@ In this section, plugin finds and illustrates the strongest path from the **sour
 
 ## Expand
 
-In this section you're able to view the subnetwork of specific genes in the selected databases. Moreover, you could expand the network and add new genes to the network based on the confidence of their connections with the current genes in the network.
+In this section you are able to view the subnetwork of specific genes in the selected databases. Moreover, you could expand the network and add new genes to the network based on the confidence of their connections with the current genes in the network.
 
 ![Expand Tab](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/expand.png)
 
@@ -47,4 +47,4 @@ In this section you're able to view the subnetwork of specific genes in the sele
 
 1- In the third panel select the number of new genes that you want to be added to the network.
 
-2- Click on 'Expand by confidences'.
+2- Click on `Expand by confidences`.
