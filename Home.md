@@ -9,7 +9,7 @@ Strpaths is a Cytoscape plugin that allows users to find the most confident path
 
 ### Quick Start - Demo
 
-All you need to get started is Cytoscape 2.8 and the Strpaths plug-in!
+All you need to get started is Cytoscape 3.x and the Strpaths plug-in!
 
 1- Download and install [CytoScape](http://www.cytoscape.org).
 
