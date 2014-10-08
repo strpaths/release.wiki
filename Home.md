@@ -3,7 +3,7 @@ Strpaths is a Cytoscape plugin that allows users to find the most confident path
 ### Requirements
 
 * Strpaths is compatible with Cytoscape version 3.x.
-* Balloon tooltip java library ([https://balloontip.java.net](https://balloontip.java.net), which is included in the project files under _jars_ folder.)
+* [Balloon tooltip java library](https://balloontip.java.net)(which is included in the project files under _jars_ folder)
 
 
 
