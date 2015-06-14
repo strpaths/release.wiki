@@ -1,23 +1,23 @@
-# Plugin, How To!
+# App, How To!
 
-1- First of all you need to install the plugin. Please find installation instructions [here](https://github.com/strpaths/release/wiki#quick-start---demo).
+1- First of all you need to install the app. Please find installation instructions [here](https://github.com/strpaths/release/wiki#quick-start---demo).
 
-2- After running Cytoscape 2.X, you can find the Strpaths plugin in submenu **plugins->Strongest Path**.
+2- After running Cytoscape 3.X, you can find the StrongestPaths app in submenu **Apps->Strongest Path**.
 
-3- In the first step, you should select either your own datasets or default datasets provided along with the plugin for using in the further steps. 
-* If you select the **Internal Database** option, you should choose one species, _Human_ or _Mouse_, that you want to work on it with the Plugin. 
+3- In the first step, you should select either your own datasets or default datasets provided along with the app for using in the further steps. 
+* If you select the **Internal Database** option, you should choose one species, _Human_ or _Mouse_, that you want to work on it with the app. 
 
 ![choose dataset](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/choose-db.png)
 
-* If you select the **User Provided Database** option, you should import your own files including annotation and PPI network into the plugin at the next step.
+* If you select the **User Provided Database** option, you should import your own files including annotation and PPI network into the app at the next step.
 
 ![User provided database](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/user-provided-db2.png)
 
-4- This plugin has two tabs **Strongest Path** and **Expand**.
+4- This app has two tabs **Strongest Path** and **Expand**.
 
 ## Strongest Path
 
-In this section, plugin finds and illustrates the strongest path from the **source genes** to the **destination genes**.
+In this section, app finds and illustrates the strongest path from the **source genes** to the **destination genes**.
 
 ![Strongest Path Tab](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/strongest-path.png)
 
