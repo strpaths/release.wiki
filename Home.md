@@ -25,4 +25,4 @@ Then browse to the location you downloaded the StrongestPath app.
 
 4- Run the plugin, which is under Apps menu.
 
-* You can find the instruction on how to run the app [here](https://github.com/strpaths/release/wiki/How-to-run-the-plugin).
+* You can find the instruction on how to run the app [here](https://github.com/strpaths/release/wiki/How-to-run-the-app).
