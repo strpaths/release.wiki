@@ -8,6 +8,7 @@ StrongestPath is a Cytoscape plugin that allows users to find the most confident
 #### Compiling Java code 
 * [Balloon tooltip java library](https://balloontip.java.net)
 * Cytoscape 3.x jar file.
+
 Both are included in the project files under _lib_ folder.
 
 
@@ -16,6 +17,7 @@ Both are included in the project files under _lib_ folder.
 Please run the following commands in the same directory as the .java files are located.
 <code>
 javac -source 1.6 -cp ".:./lib/*" *.java
+
 jar cfm StrongestPath.jar META-INF/MANIFEST.MF *.class
 </code>
 
