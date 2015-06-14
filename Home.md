@@ -9,7 +9,7 @@ StrongestPath is a Cytoscape plugin that allows users to find the most confident
 * [Balloon tooltip java library](https://balloontip.java.net)
 * Cytoscape 3.x jar file.
 
-Both are included in the project files under _lib_ folder.
+Both are included in the project files under `lib` folder.
 
 
 ## How to compile
