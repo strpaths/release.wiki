@@ -1,17 +1,17 @@
 StrongestPath is a Cytoscape plugin that allows users to find the most confident paths in protein-protein interaction (PPI) networks. While all interaction links of a PPI network are not of the same confidence level, it is important to find out from all possible paths, the ones with the highest confidence that connect a pair of proteins. StrongestPath plugin can be used while we have two groups of proteins and are looking for the highest confidence path connecting some proteins of the first group to some proteins of the second group.
 
-### Requirements
+## Requirements
 
-## Running
+#### Running
 * Cytoscape version 3.x.
 
-## Compiling Java code 
+#### Compiling Java code 
 * [Balloon tooltip java library](https://balloontip.java.net)
 * Cytoscape 3.x jar file.
 Both are included in the project files under _lib_ folder.
 
 
-### How to compile
+## How to compile
 
 Please run the following commands in the same directory as the .java files are located.
 <code>
@@ -20,7 +20,7 @@ jar cfm StrongestPath.jar META-INF/MANIFEST.MF *.class
 </code>
 
 
-### Quick Start - Demo
+## Quick Start - Demo
 
 All you need to get started is Cytoscape 3.x and the StrongestPath app!
 
