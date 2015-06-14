@@ -28,7 +28,7 @@ All you need to get started is Cytoscape 3.x and the StrongestPath app!
 
 1- Download and install [Cytoscape](http://www.cytoscape.org).
 
-2- Download the app from the here: [Strongest Path](http://apps.cytoscape.org/apps/strongestpath)
+2- Download the app from here: [Strongest Path](http://apps.cytoscape.org/apps/strongestpath)
 
 <!-- 3- More detailed information can be found in the Installation Section. -->
 
