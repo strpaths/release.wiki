@@ -14,7 +14,7 @@ Both are included in the project files under `lib` folder.
 
 ## How to compile
 
-Please run the following commands in the same directory as the .java files are located.
+Please run the following commands in the same directory as the `.java` files are located.
 ```
 javac -source 1.6 -cp ".:./lib/*" *.java
 jar cfm StrongestPath.jar META-INF/MANIFEST.MF *.class
