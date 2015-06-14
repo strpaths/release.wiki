@@ -15,10 +15,9 @@ Both are included in the project files under _lib_ folder.
 ## How to compile
 
 Please run the following commands in the same directory as the .java files are located.
-<code>
-javac -source 1.6 -cp ".:./lib/*" *.java\n
-jar cfm StrongestPath.jar META-INF/MANIFEST.MF *.class
-</code>
+<code>javac -source 1.6 -cp ".:./lib/*" *.java</code>
+<code>jar cfm StrongestPath.jar META-INF/MANIFEST.MF *.class</code>
+
 
 
 ## Quick Start - Demo
