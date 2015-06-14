@@ -2,8 +2,8 @@ StrongestPath is a Cytoscape plugin that allows users to find the most confident
 
 ### Requirements
 
-* Strpaths is compatible with Cytoscape version 3.x.
-* [Balloon tooltip java library](https://balloontip.java.net)(which is included in the project files under _jars_ folder)
+* StrongestPath is compatible with Cytoscape version 3.x.
+* For compiling Java code you will need [Balloon tooltip java library](https://balloontip.java.net), which is included in the project files under _jars_ folder.
 
 
 
