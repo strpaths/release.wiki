@@ -2,9 +2,22 @@ StrongestPath is a Cytoscape plugin that allows users to find the most confident
 
 ### Requirements
 
-* StrongestPath is compatible with Cytoscape version 3.x.
-* For compiling Java code you will need [Balloon tooltip java library](https://balloontip.java.net), which is included in the project files under _jars_ folder.
+## Running
+* Cytoscape version 3.x.
 
+## Compiling Java code 
+* [Balloon tooltip java library](https://balloontip.java.net)
+* Cytoscape 3.x jar file.
+Both are included in the project files under _lib_ folder.
+
+
+### How to compile
+
+Please run the following commands in the same directory as the .java files are located.
+<code>
+javac -source 1.6 -cp ".:./lib/*" *.java
+jar cfm StrongestPath.jar META-INF/MANIFEST.MF *.class
+</code>
 
 
 ### Quick Start - Demo
