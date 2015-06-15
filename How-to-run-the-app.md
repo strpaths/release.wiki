@@ -39,7 +39,7 @@ In this section you are able to view the subnetwork of specific genes in the sel
 
 1- Select genes in the first panel. You could either type names of the genes in the text box or use an external file that contains the gene names (use later option if you want to enter many genes).
 
-2- Then select the databases in the third panel. Note that if you selected your own database at the first step, this section would be disabled.
+2- Then select the databases in the second panel. Note that if you selected your own database at the first step, this section would be disabled.
 
 3- Click on `Show network`.
 
