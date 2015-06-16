@@ -9,6 +9,8 @@
 
 ![choose dataset](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/choose-db.png)
 
+* After the first run of plugin using the **Internal Database** option, the built-in PPI and nomenclature databases would be downloaded for the selected species. 
+
 * If you select the **User Provided Database** option, you should import your own files including annotation and PPI network into the app at the next step.
 
 ![User provided database](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/user-provided-db2.png)
