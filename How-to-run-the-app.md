@@ -15,6 +15,13 @@
 
 ![User provided database](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/user-provided-db2.png)
 
+* The annotation file should be imported as a Tab delimited text files which contains at least one column: gene_identifier_1. More types of gene identifiers are optional in this format. Therefore, an annotation table with two columns looks like the following: 
+    
+    gene_identifier_1     gene_identifier_2
+    wnt3a     89780
+    bcl9     607
+
+One row in an annotation table file represents a gene by various types of identifiers.
 4- This app has two tabs **Strongest Path** and **Expand**.
 
 ## Strongest Path
