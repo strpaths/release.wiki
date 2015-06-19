@@ -21,7 +21,8 @@
     wnt3a     89780
     bcl9     607
 
-One row in an annotation table file represents a gene by various types of identifiers.
+   One row in an annotation table file represents a gene by various types of identifiers.
+
 4- This app has two tabs **Strongest Path** and **Expand**.
 
 ## Strongest Path
