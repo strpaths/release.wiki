@@ -23,6 +23,10 @@
 
    One row in an annotation table file represents a gene by various types of identifiers.
 
+* The PPI network file should be imported as a Tab delimited text files which contains three columns: source, target and confidence_score. The value of confidence_score represents the probability of interaction between source and target which is multiplied by 100. Therefore, a network table looks like the following: 
+    source target confidence_score
+    wnt3a  bcl9   100
+
 4- This app has two tabs **Strongest Path** and **Expand**.
 
 ## Strongest Path
