@@ -15,17 +15,21 @@
 
 ![User provided database](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/user-provided-db2.png)
 
-* The annotation file should be imported as a Tab delimited text files which contains at least one column: gene_identifier_1. More types of gene identifiers are optional in this format. Therefore, an annotation table with two columns looks like the following: 
+* The annotation file should be imported as a _Tab-delimited_ text files which contains at least one column: gene_identifier_1. More types of gene identifiers are optional in this format. Therefore, an annotation table with two columns looks like the following: 
     
-    gene_identifier_1     gene_identifier_2
-    wnt3a     89780
-    bcl9     607
+    `gene_identifier_1	gene_identifier_2`
+   
+ `wnt3a	89780`
 
-   One row in an annotation table file represents a gene by various types of identifiers.
+ `bcl9	607`
 
-* The PPI network file should be imported as a Tab delimited text files which contains three columns: source, target and confidence_score. The value of confidence_score represents the probability of interaction between source and target which is multiplied by 100. Therefore, a network table looks like the following: 
-    source target confidence_score
-    wnt3a  bcl9   100
+* The PPI network file should be imported as a _Tab-delimited_ text files which contains three columns: source, target and confidence_score. The value of confidence_score represents the probability of interaction between source and target which is multiplied by 100. Therefore, a network table looks like the following: 
+   
+     `source	target	confidence_score`
+
+     `wnt3a	bcl9	100`
+
+* One row in an annotation table file represents a gene by various types of identifiers. All genes of PPI network should be introduced in rows of this file and each type of gene identifiers can be used for representing genes in PPI network file.
 
 4- This app has two tabs **Strongest Path** and **Expand**.
 
@@ -35,11 +39,11 @@ In this section, app finds and illustrates the strongest path from the **source 
 
 ![Strongest Path Tab](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/strongest-path.png)
 
-1- Select source genes and destination genes in first two panels. You could either type names of the genes in the text box or use an external file that contains the gene names (use later option if you want to enter too many genes).
+1- Enter your source and destination genes in first two panels. You could either submit your gene list in the text box or upload a text file that contains list of genes (one gene per line). The later option is proposed if you want to enter too many genes for analysis.
 
 2- Then select the databases in the third panel. Note that if you selected your own database at the first step, this section would be disabled. 
 
-3- Use the sliding bar in the last panel to accept more paths based the differences between their confidence and the strongest path confidence. If you set the sliding bar to 0 then only the strongest path (the path with the maximum confidence will be found and shown). If you set the sliding bar to a greater value, you allow the paths with lower confidences than the strongest path's confidence, to be shown. Basically, the greater the value of the sliding bar, the more paths will be found.
+3- Use the sliding bar in the last panel to accept more paths based the differences between their confidence and the strongest path confidence. If you set the sliding bar to 0 then only the strongest path (the path with the maximum confidence product will be found and shown). If you set the sliding bar to a greater value, you allow the paths with lower confidences than the strongest path's confidence, to be shown. Basically, the greater the value of the sliding bar, the more paths will be found.
 
 4- Click on `View results` to see the graph that illustrates the most confident paths from source genes to destination genes in the PPI networks of the selected databases.
 
@@ -51,7 +55,7 @@ In this section you are able to view the subnetwork of specific genes in the sel
 
 ### Step 1: Show network
 
-1- Select genes in the first panel. You could either type names of the genes in the text box or use an external file that contains the gene names (use later option if you want to enter many genes).
+1- Enter genes in the first panel. You could either submit your gene list in the text box or upload a text file that contains list of genes (one gene per line). The later option is proposed if you want to enter too many genes for analysis.
 
 2- Then select the databases in the second panel. Note that if you selected your own database at the first step, this section would be disabled.
 
@@ -63,7 +67,7 @@ Sample output:
 
 ### Step 2: Expand network
 
-1- In the third panel select the number of new genes that you want to be added to the network.
+1- In the third panel, enter the number of new genes that you want to be added to the network.
 
 2- Click on `Expand by confidences`.
 
