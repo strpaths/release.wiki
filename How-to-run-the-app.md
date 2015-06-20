@@ -7,13 +7,13 @@
 3- In the first step, you should select either your own datasets or default datasets provided along with the app for using in the further steps. 
 * If you select the **Internal Database** option, you should choose one species, _Human_ or _Mouse_, that you want to work on it with the app. 
 
-![choose dataset](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/choose-db.png)
+**!update**
 
 * After the first run of plugin using the **Internal Database** option, the built-in PPI and nomenclature databases would be downloaded for the selected species. 
 
 * If you select the **User Provided Database** option, you should import your own files including annotation and PPI network into the app at the next step.
 
-![User provided database](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/user-provided-db2.png)
+**!update**
 
 * The annotation file should be imported as a _Tab-delimited_ text files which contains at least one column: gene_identifier_1. More types of gene identifiers are optional in this format. Therefore, an annotation table with two columns looks like the following: 
     
@@ -37,7 +37,7 @@
 
 In this section, app finds and illustrates the strongest path from the **source genes** to the **destination genes**.
 
-![Strongest Path Tab](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/strongest-path.png)
+**!update (Get image from this page with this information, source:wnt3a,destination:bcl9,database:string,threshold:0)**
 
 1- Enter your source and destination genes in first two panels. You could either submit your gene list in the text box or upload a text file that contains list of genes (one gene per line). The later option is proposed if you want to enter too many genes for analysis.
 
@@ -47,11 +47,15 @@ In this section, app finds and illustrates the strongest path from the **source 
 
 4- Click on `View results` to see the graph that illustrates the most confident paths from source genes to destination genes in the PPI networks of the selected databases.
 
+Sample output:
+
+**!update (the image from the output of the mentioned setting**
+
 ## Expand
 
 In this section you are able to view the subnetwork of specific genes in the selected databases. Moreover, you could expand the network and add new genes to the network based on the confidence of their connections with the current genes in the network.
 
-![Expand Tab](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/expand.png)
+**!update (Get image from this page with this information: genes:wnt3a, bcl9, database:string,number of genes:5)**
 
 ### Step 1: Show network
 
@@ -63,7 +67,7 @@ In this section you are able to view the subnetwork of specific genes in the sel
 
 Sample output:
 
-![Network](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/network.png)
+**!update (output of show network by the mentioned setting)**
 
 ### Step 2: Expand network
 
@@ -73,4 +77,4 @@ Sample output:
 
 Sample output:
 
-![Expanded network](https://raw.githubusercontent.com/strpaths/release/master/wiki-files/expanded.png)
+**!update (output of expand network by the mentioned setting)**
