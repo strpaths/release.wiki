@@ -7,7 +7,7 @@
 3- In the first step, you should select either your own datasets or default datasets provided along with the app for using in the further steps. 
 * If you select the **Internal Database** option, you should choose one species, _Human_ or _Mouse_, that you want to work on it with the app. 
 
-**!update: picture 1**
+![DatabaseSelection](https://cloud.githubusercontent.com/assets/6417359/8390845/0799cd48-1cbe-11e5-8377-3c28f7394272.png)
 
 * After the first run of plugin using the **Internal Database** option, the built-in PPI and nomenclature databases would be downloaded for the selected species. 
 
