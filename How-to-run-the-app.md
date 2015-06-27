@@ -51,6 +51,14 @@ Sample output:
 
 ![OutputStrongestPath1](https://cloud.githubusercontent.com/assets/6417359/8390923/e752901c-1cc0-11e5-9114-9bfded3eaf45.png)
 
+In the current setting, if you change the sliding bar from 0 to a greater value for example 0.06 as shown below:
+
+![StrongestPath2](https://cloud.githubusercontent.com/assets/6417359/8390931/c4824874-1cc1-11e5-91a9-c9d245fc40f1.png)
+
+More paths will be found as follows:
+  
+![OutputStrongestPath2](https://cloud.githubusercontent.com/assets/6417359/8390934/e51ae014-1cc1-11e5-9d82-596111d7c82c.png)
+
 ## Expand
 
 In this section you are able to view the subnetwork of specific genes in the selected databases. Moreover, you could expand the network and add new genes to the network based on the confidence of their connections with the current genes in the network.
