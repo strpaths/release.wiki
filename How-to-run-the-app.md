@@ -63,8 +63,6 @@ More paths will be found as follows:
 
 In this section you are able to view the subnetwork of specific genes in the selected databases. Moreover, you could expand the network and add new genes to the network based on the confidence of their connections with the current genes in the network.
 
-**!update (Get image from this page with this information: genes:wnt3a, bcl9, database:string,number of genes:5)**
-
 ### Step 1: Show network
 
 1- Enter genes in the first panel. You could either submit your gene list in the text box or upload a text file that contains list of genes (one gene per line). The later option is proposed if you want to enter too many genes for analysis.
@@ -73,15 +71,19 @@ In this section you are able to view the subnetwork of specific genes in the sel
 
 3- Click on `Show network`.
 
+![ShowNetwork](https://cloud.githubusercontent.com/assets/6417359/8390941/27d54a16-1cc2-11e5-94f0-33efd579c260.png)
+
 Sample output:
 
-**!update (output of show network by the mentioned setting)**
+![OutputShowNetwork](https://cloud.githubusercontent.com/assets/6417359/8390945/752ef208-1cc2-11e5-88e9-c47dbcca94c6.png)
 
 ### Step 2: Expand network
 
 1- In the third panel, enter the number of new genes that you want to be added to the network.
 
 2- Click on `Expand by confidences`.
+
+
 
 Sample output:
 
