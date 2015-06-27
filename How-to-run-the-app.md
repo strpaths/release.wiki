@@ -13,7 +13,7 @@
 
 * If you select the **User Provided Database** option, you should import your own files including annotation and PPI network into the app at the next step.
 
-**!update**
+![UserProvidedDatabase](https://cloud.githubusercontent.com/assets/6417359/8390900/f32e5052-1cbf-11e5-87b0-d7e23281452a.png)
 
 * The annotation file should be imported as a _Tab-delimited_ text files which contains at least one column: gene_identifier_1. More types of gene identifiers are optional in this format. Therefore, an annotation table with two columns looks like the following: 
     
@@ -37,7 +37,7 @@
 
 In this section, app finds and illustrates the strongest path from the **source genes** to the **destination genes**.
 
-**!update (Get image from this page with this information, source:wnt3a,destination:bcl9,database:string,threshold:0)**
+![StrongestPath1](https://cloud.githubusercontent.com/assets/6417359/8390915/910185f6-1cc0-11e5-99ea-47203d8fdf68.png)
 
 1- Enter your source and destination genes in first two panels. You could either submit your gene list in the text box or upload a text file that contains list of genes (one gene per line). The later option is proposed if you want to enter too many genes for analysis.
 
@@ -49,7 +49,7 @@ In this section, app finds and illustrates the strongest path from the **source 
 
 Sample output:
 
-**!update (the image from the output of the mentioned setting**
+![OutputStrongestPath1](https://cloud.githubusercontent.com/assets/6417359/8390923/e752901c-1cc0-11e5-9114-9bfded3eaf45.png)
 
 ## Expand
 
