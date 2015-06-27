@@ -7,8 +7,7 @@
 3- In the first step, you should select either your own datasets or default datasets provided along with the app for using in the further steps. 
 * If you select the **Internal Database** option, you should choose one species, _Human_ or _Mouse_, that you want to work on it with the app. 
 
-![DatabaseSelection](https://cloud.githubusercontent.com/assets/6417359/8390845/0799cd48-1cbe-11e5-8377-3c28f7394272.png)
-
+![DatabaseSelection](https://cloud.githubusercontent.com/assets/6417359/8391667/98bb619e-1cdf-11e5-8157-6c87564f5b8b.png)
 * After the first run of plugin using the **Internal Database** option, the built-in PPI and nomenclature databases would be downloaded for the selected species. 
 
 * If you select the **User Provided Database** option, you should import your own files including annotation and PPI network into the app at the next step.
@@ -57,7 +56,7 @@ In the current setting, if you change the sliding bar from 0 to a greater value 
 
 More paths will be found as follows:
   
-![OutputStrongestPath2](https://cloud.githubusercontent.com/assets/6417359/8390934/e51ae014-1cc1-11e5-9d82-596111d7c82c.png)
+![OutputStrongestPath2](https://cloud.githubusercontent.com/assets/6417359/8391732/90d7671e-1ce1-11e5-807c-d9221c047366.png)
 
 ## Expand
 
@@ -83,8 +82,8 @@ Sample output:
 
 2- Click on `Expand by confidences`.
 
-
+![ExpandNetwork](https://cloud.githubusercontent.com/assets/6417359/8391709/0a6a57b8-1ce1-11e5-9b8d-776f5d4a5635.png)
 
 Sample output:
 
-**!update (output of expand network by the mentioned setting)**
+![OutputExpandNetwork](https://cloud.githubusercontent.com/assets/6417359/8391718/3640cc64-1ce1-11e5-9f96-9df381a8cc8a.png)
