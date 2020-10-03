@@ -2,7 +2,7 @@
 
 1- First of all you need to install the app. Please find installation instructions [here](https://github.com/strpaths/release/wiki#quick-start---demo).
 
-2- After running Cytoscape 3.X, you can find the StrongestPaths app in submenu **Apps->Strongest Path**.
+2- After running Cytoscape 3.X, you can find the StrongestPath app in submenu **Apps->StrongestPath**.
 
 3- In the first step, you should select either your own datasets or default datasets provided along with the app for using in the further steps. 
 * If you select the **Internal Database** option, you should choose one species, _Human_ or _Mouse_, that you want to work on it with the app. 
