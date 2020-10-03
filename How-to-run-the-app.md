@@ -4,15 +4,14 @@
 
 2- After running Cytoscape 3.X, you can find the StrongestPath app in submenu **Apps->StrongestPath**.
 
-3- In the first step, you should select either your own datasets or default datasets provided along with the app for using in the further steps. 
-* If you select the **Internal Database** option, you should choose one species, _Human_ or _Mouse_, that you want to work on it with the app. 
-
-![DatabaseSelection](https://cloud.githubusercontent.com/assets/6417359/8391667/98bb619e-1cdf-11e5-8157-6c87564f5b8b.png)
-* After the first run of plugin using the **Internal Database** option, the built-in PPI and nomenclature databases would be downloaded for the selected species. 
-
-* If you select the **User Provided Database** option, you should import your own files including annotation and PPI network into the app at the next step.
+3- The users can use the application either with their own data or with default datasets provided along with the app. 
+* Whenever the user start the application, if the internet connection would be available, the list of supporting species by the application will be updated and the user can easily and quickly access to the all available databases for the selected species by only clicking on the **Download/Update Databases** button. In each run of the application, firstly the built-in databases of the selected species should be loaded in the application by pressing the **Loading Databases** button.
 
 ![UserProvidedDatabase](https://cloud.githubusercontent.com/assets/6417359/8390900/f32e5052-1cbf-11e5-87b0-d7e23281452a.png)
+
+* The users can access their own data in the application by selecting the annotation file and the network file, and pressing the **Load local databases** button.
+
+![DatabaseSelection](https://cloud.githubusercontent.com/assets/6417359/8391667/98bb619e-1cdf-11e5-8157-6c87564f5b8b.png)
 
 * The annotation file should be imported as a _Tab-delimited_ text files which contains at least one column: gene_identifier_1. More types of gene identifiers are optional in this format. Therefore, an annotation table with two columns looks like the following: 
     
@@ -22,13 +21,13 @@
 
  `bcl9	607`
 
-* The PPI network file should be imported as a _Tab-delimited_ text files which contains three columns: source, target and confidence_score. The value of confidence_score represents the probability of interaction between source and target which is multiplied by 100. Therefore, a network table looks like the following: 
+* The network file should be imported as a _Tab-delimited_ text files which contains three columns: source, target and confidence_score. The value of confidence_score represents the probability of interaction between source and target which is a value between 0 and 1. Therefore, a network table looks like the following: 
    
      `source	target	confidence_score`
 
-     `wnt3a	bcl9	100`
+     `wnt3a	bcl9	0.95`
 
-* One row in an annotation table file represents a gene by various types of identifiers. All genes of PPI network should be introduced in rows of this file and each type of gene identifiers can be used for representing genes in PPI network file.
+* One row in an annotation table file represents a gene by various types of identifiers. All genes of network should be introduced in rows of this file and each type of gene identifiers can be used for representing genes in the network file.
 
 4- This app has two tabs **Strongest Path** and **Expand**.
 
